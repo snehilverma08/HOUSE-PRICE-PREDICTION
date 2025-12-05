@@ -1,0 +1,11 @@
+Location,Size_sqft,Rooms,Furnishing,Price_INR
+Delhi,1200,3,Furnished,16500000
+Mumbai,900,2,Semi-Furnished,22000000
+Bengaluru,1500,3,Unfurnished,13000000
+Hyderabad,1800,3,Furnished,11000000
+Chennai,1000,2,Unfurnished,8500000
+Pune,1300,3,Semi-Furnished,9500000
+Kolkata,1100,2,Furnished,8000000
+Lucknow,1600,3,Unfurnished,6500000
+Indore,1400,3,Semi-Furnished,6000000
+Nagpur,1700,4,Furnished,7500000
